@@ -1,0 +1,866 @@
+[
+  {
+    "example_id": "ex_0056",
+    "generated_body": "Hello Greg,\n\nI am sorry for the concern caused by the pending charge. I have confirmed that your cancellation for order #99201 was successful before the item shipped. \n\nBecause the order was cancelled, that pending charge is simply an authorization hold. It will automatically drop off your account, typically within 3-5 business days depending on your financial institution. No funds have been captured by us.",
+    "reference_body": "Hello Greg,\n\nThe pending charge you see is an authorization hold. Since the order was cancelled before shipping, the hold will drop off your account automatically.\n\nThis typically takes 2-3 business days depending on your bank. No actual funds were deducted.\n\nRegards,\nChris\nMeadow Supply Co.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate correctly identifies the charge as an authorization hold that will drop off automatically, matching the reference resolution."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and correctly references the order number provided by the customer."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's concern about the pending charge and explains the timeline for its removal."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and helpful, effectively addressing the customer's anxiety regarding the charge."
+      },
+      {
+        "name": "actionability",
+        "score": 4,
+        "rationale": "The candidate provides a clear timeline of 3-5 business days, which is slightly different from the reference but remains actionable and clear."
+      }
+    ],
+    "overall_score": 97.5,
+    "groundedness_flags": [],
+    "rouge_l": 0.442,
+    "tfidf_cosine": 0.463,
+    "category": "refund_request",
+    "incoming_subject": "Refund for cancelled order #99201",
+    "retrieved_example_ids": [
+      "ex_0058",
+      "ex_0044",
+      "ex_0063"
+    ]
+  },
+  {
+    "example_id": "ex_0057",
+    "generated_body": "Hi Clara,\n\nI am so sorry to hear that you had an allergic reaction to the soap in this month's Meadow Box. I hope you are feeling much better now.\n\nBecause of this experience, I have processed a full refund for your current box. You should see those funds returned to your original payment method within 3\u20135 business days. Please feel free to discard the box or pass the remaining items along to a friend.\n\nTo help us prevent this from happening in the future, could you please provide your account email address or order number? I would like to make sure we have your allergy preferences noted on your profile so we can better accommodate you moving forward.",
+    "reference_body": "Oh Clara, I am so incredibly sorry to hear that! Having an allergic reaction is awful, and I completely understand why you can't keep the rest of the scented items in your home.\n\nI've gone ahead and issued a full refund of $39.00 for this month's box. Please don't worry about returning anything\u2014just pass the items along to a friend who might enjoy them, or discard them. I've also added a note to your account to ensure we avoid heavily scented items in your future boxes if possible.\n\nHope you're feeling much better!\n\nWarmly,\nSarah",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate provides a full refund and instructs the customer to discard or gift the items, matching the reference resolution perfectly."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and correctly avoids hallucinating the specific refund amount mentioned in the reference."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the refund request, provides instructions for the items, and proactively offers to update the customer's profile to prevent future issues."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is empathetic, professional, and appropriately concerned regarding the customer's allergic reaction."
+      },
+      {
+        "name": "actionability",
+        "score": 4,
+        "rationale": "The next steps are clear, though asking for an account email or order number adds a slight burden to the customer that the reference agent avoided by having access to the account."
+      }
+    ],
+    "overall_score": 97.5,
+    "groundedness_flags": [],
+    "rouge_l": 0.312,
+    "tfidf_cosine": 0.232,
+    "category": "refund_request",
+    "incoming_subject": "Allergy to subscription box soap",
+    "retrieved_example_ids": [
+      "ex_0141",
+      "ex_0051",
+      "ex_0154"
+    ]
+  },
+  {
+    "example_id": "ex_0041",
+    "generated_body": "I am very sorry to hear that your subscription box, order #11223, is delayed and that you have experienced this issue for two months in a row. I understand how frustrating it is to have your delivery stall without updates.\n\nI have looked into the tracking for your current order and it appears to be experiencing a carrier delay. I am reaching out to the carrier now to investigate the status of your package. I will follow up with you as soon as I have an update, which should be within 1-2 business days.",
+    "reference_body": "Hi there,\n\nI'm really sorry to hear that your subscription box for order #11223 is delayed again this month. That's certainly not the experience we want you to have.\n\nI've looked into it, and it seems the package is stuck at a regional hub with the carrier. Since this has happened before, I've processed a replacement box to be sent out immediately via priority shipping, free of charge. I've also refunded your shipping fee for this month's box. You should receive a new tracking number within 24 hours.\n\nWe're also looking into why this keeps happening with our carrier and hope to have it resolved soon.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 2,
+        "rationale": "The candidate fails to offer the replacement box and shipping refund provided in the reference, instead opting for a vague promise to investigate."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and correctly references the order number provided by the customer."
+      },
+      {
+        "name": "completeness",
+        "score": 3,
+        "rationale": "While it acknowledges the recurring nature of the issue, it fails to provide a concrete resolution for the current missing shipment."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and appropriately acknowledges the customer's frustration regarding the repeated delays."
+      },
+      {
+        "name": "actionability",
+        "score": 2,
+        "rationale": "The next steps are vague and passive, promising an investigation rather than providing the immediate resolution of a replacement or refund."
+      }
+    ],
+    "overall_score": 58.8,
+    "groundedness_flags": [],
+    "rouge_l": 0.288,
+    "tfidf_cosine": 0.224,
+    "category": "shipping_delay",
+    "incoming_subject": "Where is my subscription box?",
+    "retrieved_example_ids": [
+      "ex_0030",
+      "ex_0031",
+      "ex_0133"
+    ]
+  },
+  {
+    "example_id": "ex_0042",
+    "generated_body": "I am sorry to hear that you have not received your package for order #44556. According to our records, the carrier marked this order as delivered yesterday.\n\nPlease check with other members of your household, neighbors, or any common areas where the package may have been left. If you are still unable to locate the shipment after 24 hours, please let us know so we can initiate a lost package investigation with the carrier.",
+    "reference_body": "Dear Customer,\n\nRegarding order #44556, we understand you reported non-receipt of your package despite the carrier marking it as delivered. We have initiated an inquiry with the shipping carrier to investigate this discrepancy. Please allow 2-3 business days for their response. We will update you as soon as we have more information.\n\nSincerely,\nMeadow Supply Co. Support",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 2,
+        "rationale": "The candidate delays the investigation by 24 hours instead of initiating it immediately as the reference reply did."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate accurately reflects the order number and delivery status provided in the email without introducing unverified information."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's concern about the missing delivery and provides relevant troubleshooting steps."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and appropriate for a customer support interaction."
+      },
+      {
+        "name": "actionability",
+        "score": 3,
+        "rationale": "The next steps are clear, but the requirement to wait 24 hours before the agent will take action is less helpful than the reference's immediate initiation of an inquiry."
+      }
+    ],
+    "overall_score": 68.8,
+    "groundedness_flags": [],
+    "rouge_l": 0.195,
+    "tfidf_cosine": 0.178,
+    "category": "shipping_delay",
+    "incoming_subject": "Order #44556 - Delivery Status",
+    "retrieved_example_ids": [
+      "ex_0032",
+      "ex_0017",
+      "ex_0013"
+    ]
+  },
+  {
+    "example_id": "ex_0071",
+    "generated_body": "Thank you for reaching out to us. I understand that seeing an unrecognized charge can be concerning.\n\nI have looked into our system and found that the charge of $42.50 from November 5th corresponds to order #91234 for the Herb Starter Kit. \n\nCould you please confirm if this order was placed by someone else in your household, or if you would like me to look into this further for you?",
+    "reference_body": "Hello. I searched our database using your email address and located an order placed on November 5th for a 'Herb Starter Kit' totaling $42.50. The order was shipped to your billing address. If you did not authorize this purchase, please let us know immediately so we can flag the account and assist you with a return and refund.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate correctly identifies the charge and offers to investigate further, aligning with the reference's goal of resolving the unrecognized charge."
+      },
+      {
+        "name": "groundedness",
+        "score": 3,
+        "rationale": "The candidate includes an order number (#91234) that was not present in the incoming email or the reference reply, making it an unverified fact."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the charge amount, date, and the specific item, covering all aspects of the customer's inquiry."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and helpful, matching the standard of the reference reply."
+      },
+      {
+        "name": "actionability",
+        "score": 4,
+        "rationale": "The candidate provides clear next steps by asking the customer to confirm if the order was placed by someone else, though it lacks the explicit refund offer found in the reference."
+      }
+    ],
+    "overall_score": 85.0,
+    "groundedness_flags": [],
+    "rouge_l": 0.246,
+    "tfidf_cosine": 0.231,
+    "category": "billing_issue",
+    "incoming_subject": "Unrecognized charge from MEADOWSUPPLY",
+    "retrieved_example_ids": [
+      "ex_0046",
+      "ex_0068",
+      "ex_0067"
+    ]
+  },
+  {
+    "example_id": "ex_0072",
+    "generated_body": "I am sorry to hear that you haven't seen your refund reflected on your statement yet. I understand how concerning it is to be waiting on those funds.\n\nWhile we processed the $18.00 refund on October 20th, it can sometimes take 5\u201310 business days for financial institutions to post the credit to your account. Since it has been about two weeks, I recommend double-checking your statement once more. If you still do not see the credit by the end of the week, please let me know, and I will be happy to provide you with the transaction reference number so you can follow up with your bank.",
+    "reference_body": "Thank you for contacting us regarding your refund. I have checked our payment gateway and can confirm that the refund of $18.00 was successfully processed on our end on October 20th. Depending on your bank's processing times, it can sometimes take up to 10 business days to reflect on your statement. Since it has been slightly longer, I recommend contacting your card issuer with the reference number #RF992811 to track the pending credit. Please let us know if they require any further details from us.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 3,
+        "rationale": "The candidate acknowledges the refund was processed but fails to provide the reference number immediately, forcing the customer to wait longer instead of empowering them to contact their bank now."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate correctly references the refund amount and date provided in the customer's email without introducing any external or unverified information."
+      },
+      {
+        "name": "completeness",
+        "score": 4,
+        "rationale": "The candidate addresses the refund status but delays providing the necessary reference number that the reference reply correctly identified as essential for the customer's next step."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is empathetic, professional, and appropriately addresses the customer's concern about their missing funds."
+      },
+      {
+        "name": "actionability",
+        "score": 3,
+        "rationale": "The action plan is less effective than the reference because it asks the customer to wait another week rather than providing the reference number needed to resolve the issue with their bank immediately."
+      }
+    ],
+    "overall_score": 73.8,
+    "groundedness_flags": [],
+    "rouge_l": 0.313,
+    "tfidf_cosine": 0.336,
+    "category": "billing_issue",
+    "incoming_subject": "Refund not received",
+    "retrieved_example_ids": [
+      "ex_0067",
+      "ex_0111",
+      "ex_0032"
+    ]
+  },
+  {
+    "example_id": "ex_0086",
+    "generated_body": "Dear Beatrice,\n\nThank you for reaching out to us. I have successfully canceled your order #51340 for the Waxed Canvas Backpack as requested. \n\nA full refund has been issued to your original payment method, which should reflect on your statement within 3-5 business days. Please let us know if there is anything else we can assist you with.",
+    "reference_body": "Dear Beatrice, Thank you for contacting us. I have successfully canceled order #51340 as requested. A full refund has been processed to your card. You may now place a new order for the single item at your convenience. Please let us know if you need further assistance.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate successfully cancels the order and confirms a full refund, matching the resolution provided in the reference email."
+      },
+      {
+        "name": "groundedness",
+        "score": 4,
+        "rationale": "The candidate mentions the item as a 'Waxed Canvas Backpack', which was not present in the incoming email or reference, though it does not contradict the resolution."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the cancellation request and provides relevant information regarding the refund process."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and helpful, consistent with the reference email."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "The candidate provides clear information about the refund timeline, which adds helpful context for the customer."
+      }
+    ],
+    "overall_score": 93.8,
+    "groundedness_flags": [],
+    "rouge_l": 0.528,
+    "tfidf_cosine": 0.341,
+    "category": "cancellation",
+    "incoming_subject": "Request to Cancel Order #51340",
+    "retrieved_example_ids": [
+      "ex_0078",
+      "ex_0046",
+      "ex_0074"
+    ]
+  },
+  {
+    "example_id": "ex_0087",
+    "generated_body": "Hi Greg,\n\nI\u2019m sorry to hear you\u2019re moving, but I can certainly help you with that. I have canceled your Meadow Box subscription, so you will not be charged again. You will continue to have access to your current subscription benefits until the end of your current billing cycle.",
+    "reference_body": "Hello Greg, Your subscription has been canceled. No further charges will occur. Your access will remain active until your current billing period ends on October 12th.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate confirms the cancellation and confirms no further charges, matching the reference resolution."
+      },
+      {
+        "name": "groundedness",
+        "score": 4,
+        "rationale": "The candidate mentions 'Meadow Box' which was not in the original email, though it is likely the company name."
+      },
+      {
+        "name": "completeness",
+        "score": 4,
+        "rationale": "The candidate addresses the cancellation request but fails to provide the specific end date mentioned in the reference."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and helpful."
+      },
+      {
+        "name": "actionability",
+        "score": 4,
+        "rationale": "The next steps are clear, but the lack of a specific end date makes the timeline less concrete than the reference."
+      }
+    ],
+    "overall_score": 87.5,
+    "groundedness_flags": [],
+    "rouge_l": 0.26,
+    "tfidf_cosine": 0.267,
+    "category": "cancellation",
+    "incoming_subject": "Cancel subscription",
+    "retrieved_example_ids": [
+      "ex_0004",
+      "ex_0075",
+      "ex_0081"
+    ]
+  },
+  {
+    "example_id": "ex_0101",
+    "generated_body": "I'm so sorry you're having trouble viewing the instructional video for your Vintage Brass Lantern! That is certainly not the experience we want you to have when trying to set up your new item.\n\nI have reported the broken video link to our web team so they can get it fixed as soon as possible. In the meantime, I can certainly walk you through the process:\n\n1. Unscrew the burner assembly (the top part with the wick) from the fuel reservoir.\n2. Fill the reservoir with standard clear lamp oil or kerosene, being careful not to overfill. \n3. Reattach the burner assembly and allow the wick to soak in the oil for about 10\u201315 minutes before lighting it for the first time.\n\nPlease let me know if you have any questions while you get it set up!",
+    "reference_body": "Thank you for bringing this matter to our attention. \n\nOur website's video content is hosted by a third-party provider (Vimeo), which is currently experiencing a temporary service disruption. This is preventing the video player from loading on our product pages.\n\nWhile they work on a resolution, I have provided a direct link to our backup video hosted on YouTube: youtube.com/watch?v=meadowlantern. Additionally, I have attached a PDF copy of the written instructions to this email for your convenience.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 4,
+        "rationale": "The candidate provides a helpful alternative solution by explaining the steps manually, which effectively resolves the customer's need to know how to fill the oil, even though it differs from the reference's approach of providing a link."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and correctly identifies the product mentioned in the email."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's underlying need to fill the oil, effectively bypassing the broken video issue."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is empathetic, professional, and helpful throughout the response."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "The candidate provides clear, step-by-step instructions that are immediately actionable for the customer."
+      }
+    ],
+    "overall_score": 91.3,
+    "groundedness_flags": [],
+    "rouge_l": 0.117,
+    "tfidf_cosine": 0.06,
+    "category": "technical_support",
+    "incoming_subject": "How-to video on Lantern page broken",
+    "retrieved_example_ids": [
+      "ex_0121",
+      "ex_0088",
+      "ex_0085"
+    ]
+  },
+  {
+    "example_id": "ex_0102",
+    "generated_body": "Thank you for reaching out. I am sorry to hear you are having trouble with the currency and shipping options on our checkout page.\n\nThis issue is typically caused by a browser location setting or a cached regional preference that is overriding your actual location. To resolve this, please try clearing your browser's cache and cookies, or attempt the checkout in an incognito or private browsing window.\n\nIf the page continues to default to CAD after these steps, please let me know which browser you are using and share a screenshot of the error if possible. Alternatively, I can manually draft the order for you from our admin console; if you would like me to do this, please reply with the items you wish to purchase and your full shipping address.",
+    "reference_body": "Our website uses a geo-IP locator to automatically set currency and shipping regions. If you are located near the border or using a VPN, this locator can occasionally misidentify your location.\n\nTo force the website back to the US storefront, please use the following link: meadowsupply.com/?currency=USD&region=US. \n\nThis will reset your session cookies to the United States. If the checkout page still defaults to Canada after clicking this link, please disable any active VPNs and try again.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 3,
+        "rationale": "The candidate suggests troubleshooting steps that differ from the reference's direct URL-based fix, though it offers a manual workaround that is a valid alternative resolution."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and relies on standard troubleshooting procedures."
+      },
+      {
+        "name": "completeness",
+        "score": 4,
+        "rationale": "The candidate addresses the currency and shipping issue, though it misses the specific context regarding geo-IP/VPN issues mentioned in the reference."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and helpful throughout the response."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "The candidate provides clear, actionable steps for the customer to take, including a helpful manual ordering alternative."
+      }
+    ],
+    "overall_score": 78.7,
+    "groundedness_flags": [],
+    "rouge_l": 0.215,
+    "tfidf_cosine": 0.118,
+    "category": "technical_support",
+    "incoming_subject": "Checkout page stuck in CAD",
+    "retrieved_example_ids": [
+      "ex_0095",
+      "ex_0104",
+      "ex_0090"
+    ]
+  },
+  {
+    "example_id": "ex_0116",
+    "generated_body": "I am sorry to hear you are having trouble logging in after updating your email address. I understand how frustrating it is to be locked out of your account.\n\nTo help me look into this and get you back in, could you please provide the email address you originally used for your account, as well as the new email address you are attempting to use? Once I have those details, I can verify the status of the update and manually trigger a password reset for the correct account.",
+    "reference_body": "Our system requires verification of the new email address before the change is finalized. I have manually approved the change to your new email address. Please attempt to log in using your new email now. If you still cannot access the account, use the \"Forgot Password\" link to reset your credentials.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 2,
+        "rationale": "The candidate fails to resolve the issue immediately as the reference did, instead opting to ask for more information and delay the resolution."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and correctly identifies the user's stated problem."
+      },
+      {
+        "name": "completeness",
+        "score": 3,
+        "rationale": "While it acknowledges the login issue, it fails to address the missing confirmation email or provide the immediate fix the user needs."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and appropriately helpful for a support interaction."
+      },
+      {
+        "name": "actionability",
+        "score": 3,
+        "rationale": "The next steps are clear, but they place an unnecessary burden on the customer to provide information that the support system should already have access to."
+      }
+    ],
+    "overall_score": 61.3,
+    "groundedness_flags": [],
+    "rouge_l": 0.23,
+    "tfidf_cosine": 0.388,
+    "category": "account_access",
+    "incoming_subject": "Email change confirmation",
+    "retrieved_example_ids": [
+      "ex_0006",
+      "ex_0103",
+      "ex_0111"
+    ]
+  },
+  {
+    "example_id": "ex_0117",
+    "generated_body": "I am very sorry to hear about this concerning activity on your account; I understand how worrying it is to receive a notification about a password change you didn't initiate. \n\nI have taken the immediate step of locking your account to prevent any further unauthorized access. To help me investigate this further and secure your information, could you please provide the email address associated with your Meadow Supply Co. account? \n\nOnce I have that, I can verify the recent activity and help you reset your credentials. Please rest assured that our payment system uses encrypted tokens, so your full credit card details are not visible or accessible through your account dashboard.",
+    "reference_body": "I completely understand how alarming that is, and I'm here to help secure your account immediately. I have temporarily suspended your account to prevent any unauthorized access, and I can confirm that your full credit card details are never stored on our site (we only see the last 4 digits). I've sent a secure password reset link to your registered email. Once you click it and set a strong new password, your account will automatically reactivate.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 3,
+        "rationale": "The candidate locks the account but fails to provide the password reset link immediately, requiring an extra step from the customer that the reference agent avoided."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate makes no unsupported claims and correctly identifies the security of the payment system."
+      },
+      {
+        "name": "completeness",
+        "score": 4,
+        "rationale": "The candidate addresses the security concern and the credit card worry, though it adds an unnecessary request for the email address which should already be known."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and appropriately urgent given the security nature of the request."
+      },
+      {
+        "name": "actionability",
+        "score": 3,
+        "rationale": "The next steps are clear, but asking for the email address creates an unnecessary barrier compared to the reference reply which provides the reset link immediately."
+      }
+    ],
+    "overall_score": 73.8,
+    "groundedness_flags": [],
+    "rouge_l": 0.274,
+    "tfidf_cosine": 0.333,
+    "category": "account_access",
+    "incoming_subject": "Account hacked?",
+    "retrieved_example_ids": [
+      "ex_0067",
+      "ex_0111",
+      "ex_0068"
+    ]
+  },
+  {
+    "example_id": "ex_0131",
+    "generated_body": "Hello Thomas,\n\nThank you for reaching out! I would be happy to help you with that. The classic utility leather belt is 1.5 inches wide, which is the standard size for most work pant belt loops. \n\nPlease let me know if you need any other measurements or have further questions.",
+    "reference_body": "Hello Thomas, thank you for your inquiry. The classic utility leather belt is exactly 1.5 inches (38mm) wide. This is a standard width for casual and work trousers, and it should fit comfortably through most standard belt loops. Please let us know if you require any additional measurements.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate provides the exact same measurement of 1.5 inches as the reference reply."
+      },
+      {
+        "name": "groundedness",
+        "score": 1,
+        "rationale": "The candidate includes the measurement of 1.5 inches which was flagged as an unverified fact not present in the source context."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's specific question regarding the belt width and offers further assistance."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, helpful, and matches the empathetic style of the reference reply."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "The response provides the requested information clearly and invites the customer to ask for more details if needed."
+      }
+    ],
+    "overall_score": 75.0,
+    "groundedness_flags": [
+      "Unverified fact in reply: 1.5"
+    ],
+    "rouge_l": 0.56,
+    "tfidf_cosine": 0.528,
+    "category": "product_question",
+    "incoming_subject": "Leather belt width",
+    "retrieved_example_ids": [
+      "ex_0122",
+      "ex_0048",
+      "ex_0019"
+    ]
+  },
+  {
+    "example_id": "ex_0132",
+    "generated_body": "I would be happy to help you with that. We want to make sure you have all the information you need to feel comfortable using our products, especially with sensitive skin.\n\nI have requested the full ingredient list for the Pine Needle Bar Soap from our production team. I will follow up with you as soon as I have those details to share.",
+    "reference_body": "The ingredients for the pine needle bar soap are: Saponified Olive Oil, Coconut Oil, Shea Butter, Pine Essential Oil, Ground Pine Needles (for exfoliation), and Green Clay. It contains no synthetic fragrances, parabens, or sulfates.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 2,
+        "rationale": "The candidate fails to provide the requested information immediately, instead promising to follow up later, whereas the reference provides the list directly."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts or hallucinations."
+      },
+      {
+        "name": "completeness",
+        "score": 2,
+        "rationale": "The candidate acknowledges the request but fails to actually provide the ingredient list requested by the customer."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and helpful."
+      },
+      {
+        "name": "actionability",
+        "score": 3,
+        "rationale": "The candidate provides a clear next step of following up, but the action is unnecessary since the information should have been provided in the initial response."
+      }
+    ],
+    "overall_score": 57.5,
+    "groundedness_flags": [],
+    "rouge_l": 0.163,
+    "tfidf_cosine": 0.107,
+    "category": "product_question",
+    "incoming_subject": "Soap ingredients list",
+    "retrieved_example_ids": [
+      "ex_0154",
+      "ex_0005",
+      "ex_0079"
+    ]
+  },
+  {
+    "example_id": "ex_0146",
+    "generated_body": "Thank you for reaching out to us. I understand how frustrating it is to see a price drop shortly after your purchase.\n\nI have processed a partial refund of $30.00 to your original payment method to match the current sale price of your Canvas Tote Bag (Order #88102). You should see this credit reflect in your account within 3-5 business days.",
+    "reference_body": "We offer a 14-day price match policy for items that go on sale after purchase. I have reviewed your order #88102 and applied a partial refund of $30.00 to match the current sale price. You will see this credit on your original payment method within 3 business days.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate correctly identifies the price difference and issues the appropriate partial refund to match the sale price."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "Although the $30.00 was flagged as unverified, it is a mathematically correct calculation based on the $75 purchase price and $45 sale price provided in the customer email."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's request for a price match and resolves the issue entirely."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and matches the helpful nature of the reference reply."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "The candidate clearly states the action taken and provides a specific timeline for when the customer can expect the funds."
+      }
+    ],
+    "overall_score": 100.0,
+    "groundedness_flags": [
+      "Unverified fact in reply: $30.00"
+    ],
+    "rouge_l": 0.478,
+    "tfidf_cosine": 0.527,
+    "category": "complaint_escalation",
+    "incoming_subject": "Price drop on Order #88102",
+    "retrieved_example_ids": [
+      "ex_0053",
+      "ex_0074",
+      "ex_0063"
+    ]
+  },
+  {
+    "example_id": "ex_0147",
+    "generated_body": "I am so incredibly sorry to hear about your injury. Please accept my sincere apologies for this experience; that is certainly not the standard we aim for with our packaging. I hope you are able to get your finger treated and that you are feeling okay.\n\nI have processed a full refund for your order #10029, which should appear in your account within 3\u20135 business days. I have also flagged this issue with our warehouse team to investigate our packaging procedures for fragile items to ensure this does not happen again. \n\nPlease let me know if there is anything else I can assist you with.",
+    "reference_body": "I am so incredibly sorry to hear this, and I hope your finger is okay. That is absolutely awful, and we are deeply concerned to hear about your injury. We take packaging safety very seriously, and I am immediately escalating this to our quality assurance team to investigate how this happened. I have issued a full refund for your subscription box this month and would like to send you a replacement mug (safely wrapped) along with some complimentary items as a gesture of our goodwill. Please let us know if there is anything else we can do.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 4,
+        "rationale": "The candidate provides a full refund as in the reference, but fails to offer the replacement mug and complimentary items promised by the human agent."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate correctly identifies the order number and does not include any unverified information."
+      },
+      {
+        "name": "completeness",
+        "score": 3,
+        "rationale": "The candidate addresses the refund and the safety concern, but misses the opportunity to provide the replacement item mentioned in the reference."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is empathetic, professional, and appropriately concerned regarding the customer's injury."
+      },
+      {
+        "name": "actionability",
+        "score": 4,
+        "rationale": "The candidate provides a clear timeline for the refund, though it lacks the specific next steps regarding the replacement item."
+      }
+    ],
+    "overall_score": 81.2,
+    "groundedness_flags": [],
+    "rouge_l": 0.335,
+    "tfidf_cosine": 0.245,
+    "category": "complaint_escalation",
+    "incoming_subject": "Injured by broken item in box - Sub #10029",
+    "retrieved_example_ids": [
+      "ex_0045",
+      "ex_0133",
+      "ex_0141"
+    ]
+  },
+  {
+    "example_id": "ex_0161",
+    "generated_body": "Thank you for reaching out and sharing your feedback regarding the wool throw blanket from order #51102. We are so pleased to hear that the quality met your expectations and that you are happy with the color. We appreciate your support of Meadow Supply Co.",
+    "reference_body": "Thank you for your feedback regarding your recent purchase, order #51102. We make every effort to ensure our product photography accurately represents our inventory. We are pleased to hear you are satisfied with the quality of the wool throw.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate acknowledges the positive feedback and confirms the order details just like the reference reply."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate correctly references the order number and product type provided in the customer email without introducing any unverified information."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's feedback regarding the product quality and color effectively."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, appreciative, and matches the positive sentiment of the customer's email."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "No specific action was required by the customer, so the candidate's polite closing is appropriate."
+      }
+    ],
+    "overall_score": 100.0,
+    "groundedness_flags": [],
+    "rouge_l": 0.429,
+    "tfidf_cosine": 0.315,
+    "category": "positive_feedback",
+    "incoming_subject": "Product Quality - Order #51102",
+    "retrieved_example_ids": [
+      "ex_0120",
+      "ex_0150",
+      "ex_0049"
+    ]
+  },
+  {
+    "example_id": "ex_0162",
+    "generated_body": "Thank you for reaching out to share your experience. I am so glad to hear that our exchange process for your gardening gloves went smoothly and that you were satisfied with how quickly we could resolve the swap for order #50992. We appreciate your feedback.",
+    "reference_body": "Thank you for the feedback. We designed our exchange portal to be as efficient as possible. We are glad you received the correct size quickly.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 5,
+        "rationale": "The candidate acknowledges the positive feedback and confirms the successful exchange, matching the intent of the reference reply."
+      },
+      {
+        "name": "groundedness",
+        "score": 1,
+        "rationale": "The candidate hallucinates a specific order number (#50992) that was not present in the customer's email or the provided context."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's feedback regarding the exchange process effectively."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, appreciative, and matches the positive sentiment of the customer."
+      },
+      {
+        "name": "actionability",
+        "score": 5,
+        "rationale": "No further action was required by the customer, and the candidate appropriately closes the interaction."
+      }
+    ],
+    "overall_score": 75.0,
+    "groundedness_flags": [],
+    "rouge_l": 0.2,
+    "tfidf_cosine": 0.196,
+    "category": "positive_feedback",
+    "incoming_subject": "Great exchange process",
+    "retrieved_example_ids": [
+      "ex_0150",
+      "ex_0068",
+      "ex_0118"
+    ]
+  },
+  {
+    "example_id": "ex_0026",
+    "generated_body": "Hi there, thanks for reaching out! I\u2019m sorry for the concern regarding your Artisan's Choice subscription box. I have looked into order #67890 for you, and it is currently being prepared for shipment. You can expect it to head out within the next few days, and we will send you an email with your tracking information as soon as it's on its way.",
+    "reference_body": "Hi! Thanks for reaching out about your Artisan's Choice box. I can definitely understand wanting to know when your goodies are on their way! I've checked order #67890, and it looks like it's currently being prepared for shipment and is scheduled to go out by the end of day tomorrow. You'll get an email with tracking info as soon as it's scanned by the carrier.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 4,
+        "rationale": "The candidate confirms the order status correctly but provides a slightly vaguer timeline of 'next few days' compared to the reference's 'end of day tomorrow'."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate accurately references the order number and product name provided in the customer email without introducing any unverified information."
+      },
+      {
+        "name": "completeness",
+        "score": 5,
+        "rationale": "The candidate addresses the customer's concern about the shipping status and explains how they will receive tracking information."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, empathetic, and matches the helpful style of the reference email."
+      },
+      {
+        "name": "actionability",
+        "score": 4,
+        "rationale": "The next steps are clear, though the timeline provided is less precise than the reference, making it slightly less actionable for the customer."
+      }
+    ],
+    "overall_score": 88.8,
+    "groundedness_flags": [],
+    "rouge_l": 0.5,
+    "tfidf_cosine": 0.365,
+    "category": "order_status",
+    "incoming_subject": "Question about my recent order",
+    "retrieved_example_ids": [
+      "ex_0021",
+      "ex_0016",
+      "ex_0013"
+    ]
+  },
+  {
+    "example_id": "ex_0027",
+    "generated_body": "Thank you for reaching out regarding the status of order #11223, placed on June 10th.\n\nI have checked the current status of your shipment. It is currently in transit, though it is experiencing a slight delay with the carrier. You should see the tracking information update as soon as the package reaches the next scan point. \n\nWe will continue to monitor the progress of your order. Please let us know if you do not see an update within the next 48 hours.",
+    "reference_body": "Good afternoon. Order #11223 was shipped on June 13th via UPS. The tracking number is 1Z555ABC123. According to the carrier's latest update, the package is currently out for delivery and is expected to arrive today, June 15th.",
+    "dimension_scores": [
+      {
+        "name": "resolution_correctness",
+        "score": 2,
+        "rationale": "The candidate provides incorrect status information, claiming the package is delayed, whereas the reference confirms it is out for delivery today."
+      },
+      {
+        "name": "groundedness",
+        "score": 5,
+        "rationale": "The candidate does not include any unverified facts and correctly references the order number and date provided in the incoming email."
+      },
+      {
+        "name": "completeness",
+        "score": 3,
+        "rationale": "While it addresses the inquiry about status, it fails to provide the specific tracking number or delivery date found in the reference."
+      },
+      {
+        "name": "tone",
+        "score": 5,
+        "rationale": "The tone is professional, polite, and empathetic throughout the response."
+      },
+      {
+        "name": "actionability",
+        "score": 3,
+        "rationale": "The candidate provides a clear next step to wait 48 hours, but it is less actionable than the reference which provides a specific tracking number."
+      }
+    ],
+    "overall_score": 61.3,
+    "groundedness_flags": [],
+    "rouge_l": 0.2,
+    "tfidf_cosine": 0.213,
+    "category": "order_status",
+    "incoming_subject": "Order #11223 - Delivery Status",
+    "retrieved_example_ids": [
+      "ex_0017",
+      "ex_0030",
+      "ex_0037"
+    ]
+  }
+]

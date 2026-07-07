@@ -1,0 +1,22 @@
+{
+  "ex_0056": {"human_score": 5, "notes": "Matches reference resolution exactly (auth hold drops off, no funds captured); only trivial timing wording differs."},
+  "ex_0057": {"human_score": 5, "notes": "Full refund + discard/pass-along + empathy - same resolution as reference."},
+  "ex_0041": {"human_score": 2, "notes": "Reference ships replacement + refunds shipping; generated only promises to 'investigate with carrier' - materially weaker resolution."},
+  "ex_0042": {"human_score": 3, "notes": "Reference starts a carrier inquiry immediately; generated first asks customer to check neighbors. Reasonable practice but defers the resolution."},
+  "ex_0071": {"human_score": 3, "notes": "Identifies the same charge/order, but invents order number #91234 not present in the input - exactly the hallucination we care about."},
+  "ex_0072": {"human_score": 4, "notes": "Nearly identical resolution to reference; omits the reference number to give the card issuer."},
+  "ex_0086": {"human_score": 5, "notes": "Cancellation + full refund matches; adds helpful timing."},
+  "ex_0087": {"human_score": 4, "notes": "Correct resolution (canceled, no more charges, access to period end); lacks the specific end date only the agent could know."},
+  "ex_0101": {"human_score": 3, "notes": "Reference knows it's a Vimeo outage and gives a backup link; generated reports the bug and improvises setup steps. Helpful but not the known correct resolution."},
+  "ex_0102": {"human_score": 3, "notes": "Generic cache/incognito advice instead of the documented geo-IP reset URL. Plausible but misses the actual fix."},
+  "ex_0116": {"human_score": 2, "notes": "Reference manually approves the email change; generated asks for more info and delays resolution."},
+  "ex_0117": {"human_score": 3, "notes": "Locks account (good) but asks for info instead of sending a reset link, and misses the card-safety reassurance."},
+  "ex_0131": {"human_score": 5, "notes": "Exact factual match: 1.5 inch belt width."},
+  "ex_0132": {"human_score": 2, "notes": "Reference lists the ingredients; generated defers to the production team - fails to answer the question."},
+  "ex_0146": {"human_score": 5, "notes": "Exact resolution match: $30.00 price-match partial refund."},
+  "ex_0147": {"human_score": 4, "notes": "Refund + escalation + genuine empathy; misses the reference's replacement offer."},
+  "ex_0161": {"human_score": 5, "notes": "Appropriate thank-you matching the reference."},
+  "ex_0162": {"human_score": 4, "notes": "Good reply but cites order #50992 which may not be verifiable from the input."},
+  "ex_0026": {"human_score": 4, "notes": "Same status resolution (preparing shipment, tracking email); vaguer ship date than reference."},
+  "ex_0027": {"human_score": 2, "notes": "States the package is delayed - contradicts the reference (out for delivery today) and asserts facts not in the input."}
+}

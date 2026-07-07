@@ -1,0 +1,9 @@
+{
+  "incoming_subject": "Wrong size shipped - order #70412",
+  "incoming_body": "Hi, I ordered a medium fleece pullover (order #70412) but received a small. I'd like the correct size sent out, and I need it before this weekend if at all possible. What do I do with the wrong one?",
+  "customer_context": {
+    "order_id": "70412",
+    "product": "medium fleece pullover",
+    "prior_thread": null
+  }
+}

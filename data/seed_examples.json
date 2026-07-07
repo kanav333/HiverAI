@@ -1,0 +1,170 @@
+[
+  {
+    "id": "seed_001",
+    "category": "refund_request",
+    "incoming_subject": "Refund for damaged mug set - order #48213",
+    "incoming_body": "Hi, I received order #48213 (the 4-piece stoneware mug set) yesterday and two of the four mugs arrived cracked. I've attached photos. I'd like a refund rather than a replacement since I'm not sure I trust the packaging at this point. Thanks, Priya",
+    "customer_context": {
+      "order_id": "48213",
+      "product": "4-piece stoneware mug set",
+      "prior_thread": null
+    },
+    "reply_body": "Hi Priya,\n\nI'm really sorry two of the mugs arrived cracked - that's on us, not you, and I completely understand not wanting a replacement after that.\n\nI've gone ahead and issued a full refund of $34.00 to the card used for order #48213. You should see it back in your account within 3-5 business days depending on your bank. No need to return the damaged mugs - please just recycle or dispose of them.\n\nThanks for including the photos, that helped us flag this with our packaging team so we can tighten things up.\n\nBest,\nJordan",
+    "agent_persona": "empathetic",
+    "tags": ["refund", "damaged_item", "no_return_needed"]
+  },
+  {
+    "id": "seed_002",
+    "category": "shipping_delay",
+    "incoming_subject": "Where is my order? #55910",
+    "incoming_body": "I ordered a birthday gift (order #55910) 9 days ago and selected 3-5 day shipping. The tracking hasn't updated in 6 days and just says 'label created'. The birthday is tomorrow. Can someone actually tell me what's going on?",
+    "customer_context": {
+      "order_id": "55910",
+      "product": "gift item",
+      "prior_thread": null
+    },
+    "reply_body": "Hi there,\n\nI checked order #55910 and you're right to be frustrated - the carrier scanned the label but the package never actually moved, which looks like it got lost in transit on their end.\n\nSince I can't get this to you before tomorrow, here's what I'd like to do: I'm shipping a replacement via overnight courier today at no charge, which should arrive by end of day tomorrow. I'm also refunding the original shipping fee. You'll get a new tracking number within the hour.\n\nI know that doesn't undo the stress of a delayed gift, but I want to make sure you actually have something in hand for tomorrow.\n\nSincerely,\nMarcus",
+    "agent_persona": "empathetic",
+    "tags": ["lost_package", "expedited_reship", "shipping_refund"]
+  },
+  {
+    "id": "seed_003",
+    "category": "billing_issue",
+    "incoming_subject": "Charged twice this month",
+    "incoming_body": "I was charged $19.99 on the 3rd and again $19.99 on the 5th for my monthly subscription. I only have one account (email on file). Please refund the duplicate charge.",
+    "customer_context": {
+      "order_id": null,
+      "product": "monthly subscription, $19.99/mo",
+      "prior_thread": null
+    },
+    "reply_body": "Thank you for flagging this. I looked at the billing history on your account and confirmed there were two charges of $19.99 within the same billing cycle - the second one was a duplicate caused by a retry error on our payment processor's end, not anything you did.\n\nI've refunded the duplicate charge from the 5th; it will appear on your statement within 5-7 business days. Your next regular charge will be on the normal cycle date and will not be affected.\n\nLet me know if the refund doesn't show up by early next week and I'll follow up directly with our payments team.\n\nRegards,\nAlex",
+    "agent_persona": "formal",
+    "tags": ["duplicate_charge", "billing_refund"]
+  },
+  {
+    "id": "seed_004",
+    "category": "cancellation",
+    "incoming_subject": "Cancel my subscription",
+    "incoming_body": "Please cancel my subscription effective immediately. I don't need a reason, just cancel it.",
+    "customer_context": {
+      "order_id": null,
+      "product": "monthly subscription",
+      "prior_thread": null
+    },
+    "reply_body": "Done - your subscription is canceled effective immediately, and you won't be charged again. You'll still have access to your account through the end of the period you already paid for.\n\nIf you change your mind, just reply to this email and we can turn it back on.",
+    "agent_persona": "terse_professional",
+    "tags": ["cancellation", "no_further_charges"]
+  },
+  {
+    "id": "seed_005",
+    "category": "technical_support",
+    "incoming_subject": "App crashes every time I open the export screen",
+    "incoming_body": "Every time I tap 'Export to PDF' the app immediately closes. This happens 100% of the time, on iPhone 13, app version 4.2.1. I need to send this report to my accountant today.",
+    "customer_context": {
+      "order_id": null,
+      "product": "mobile app v4.2.1",
+      "prior_thread": null
+    },
+    "reply_body": "Sorry about that - a crash on export is a real blocker, especially with a deadline today.\n\nThis matches a known issue in 4.2.1 on iOS affecting PDF export for reports over a certain size. Two things that should get you unblocked right now:\n\n1. Try Export > Export to CSV instead of PDF - this doesn't hit the same bug and your accountant can open it in Excel/Numbers.\n2. We shipped a fix for the PDF crash in version 4.2.2, available now in the App Store - updating should resolve it directly.\n\nIf you update to 4.2.2 and it still crashes, reply here with the report size (or a screen recording if you can) and I'll escalate it to engineering directly.",
+    "agent_persona": "empathetic",
+    "tags": ["known_bug", "workaround", "app_update"]
+  },
+  {
+    "id": "seed_006",
+    "category": "account_access",
+    "incoming_subject": "Locked out - not receiving reset email",
+    "incoming_body": "I can't log in and the 'forgot password' email never arrives. I checked spam. My account email is on file, I just need back in, this is urgent for work.",
+    "customer_context": {
+      "order_id": null,
+      "product": "account login",
+      "prior_thread": null
+    },
+    "reply_body": "I can help get you back in right now. Password reset emails can occasionally get silently dropped by some corporate mail filters even when they're not in spam.\n\nI've manually triggered a new reset email to the address on file - please check again in the next 2-3 minutes. If it still doesn't arrive, reply here with an alternate email address and I'll update your account and send the reset there instead so you're not stuck waiting on the first inbox.\n\nI'll keep an eye on this thread until you're confirmed back in.",
+    "agent_persona": "empathetic",
+    "tags": ["password_reset", "email_delivery_issue"]
+  },
+  {
+    "id": "seed_007",
+    "category": "product_question",
+    "incoming_subject": "Is the oak cutting board dishwasher safe?",
+    "incoming_body": "Quick question before I buy - is the large oak cutting board dishwasher safe, or does it need to be hand washed?",
+    "customer_context": {
+      "order_id": null,
+      "product": "large oak cutting board",
+      "prior_thread": null
+    },
+    "reply_body": "Good question - the oak cutting board should be hand washed only. Dishwashers combine heat and prolonged moisture that will warp and crack solid wood over time, even with a water-resistant finish.\n\nFor care, we recommend washing with warm soapy water, drying immediately, and oiling it with food-safe mineral oil every few weeks to keep it from drying out. Treated this way, it'll easily outlast a dishwasher-safe plastic board.\n\nHappy to answer anything else before you order!",
+    "agent_persona": "formal",
+    "tags": ["care_instructions", "pre_sale_question"]
+  },
+  {
+    "id": "seed_008",
+    "category": "complaint_escalation",
+    "incoming_subject": "This is the third time I'm emailing about this",
+    "incoming_body": "I've emailed twice already about my missing order #61045 and gotten no response in a week. I'm about to just dispute the charge with my bank. This is genuinely unacceptable service.",
+    "customer_context": {
+      "order_id": "61045",
+      "product": null,
+      "prior_thread": "two prior unanswered emails about a missing order, per customer"
+    },
+    "reply_body": "I'm sorry - you should never have had to email three times about this, and I understand why you're ready to dispute the charge. That's a real failure on our end to get back to you, not a reflection of how seriously we're taking this now.\n\nI looked into order #61045: it shows as delivered by the carrier, but I'm not going to ask you to prove otherwise given how long this has dragged on. I've processed a full refund today, and separately reshipped the order at no charge with expedited shipping so you actually get the product too. You'll get both a refund confirmation and a new tracking number within the hour.\n\nI've also flagged the two unanswered emails internally so we can figure out why they fell through - that shouldn't have happened and I want to make sure it doesn't happen to you or anyone else again.",
+    "agent_persona": "empathetic",
+    "tags": ["escalation", "refund_and_reship", "service_failure_acknowledged"]
+  },
+  {
+    "id": "seed_009",
+    "category": "positive_feedback",
+    "incoming_subject": "Just wanted to say thanks",
+    "incoming_body": "The replacement you sent for my broken lamp arrived super fast and the packaging was way better this time. Just wanted to say I appreciate it, wasn't expecting to have to email at all but glad it was handled well.",
+    "customer_context": {
+      "order_id": null,
+      "product": "lamp replacement",
+      "prior_thread": "prior replacement request for broken lamp"
+    },
+    "reply_body": "This genuinely made my day - thank you for taking the time to write in. I'm glad the replacement got to you quickly and that the packaging held up better this round; we did rework it recently specifically because of feedback like your original report, so it's great to hear it's working.\n\nEnjoy the lamp, and thanks again for the kind note.",
+    "agent_persona": "empathetic",
+    "tags": ["thank_you", "packaging_improvement"]
+  },
+  {
+    "id": "seed_010",
+    "category": "order_status",
+    "incoming_subject": "Status of order #59872",
+    "incoming_body": "Hi, could you tell me the current status of order #59872? I placed it 4 days ago and haven't gotten a shipping confirmation yet, just want to check it's on track.",
+    "customer_context": {
+      "order_id": "59872",
+      "product": null,
+      "prior_thread": null
+    },
+    "reply_body": "Hi, happy to check that for you. Order #59872 is currently in final packing and is scheduled to ship tomorrow - you'll get a shipping confirmation with tracking as soon as it leaves our warehouse. Based on standard transit times, it should arrive within 4-6 business days after that.\n\nLet me know if you need it by a specific date and I can look into expediting.",
+    "agent_persona": "formal",
+    "tags": ["status_check", "on_track"]
+  },
+  {
+    "id": "seed_011",
+    "category": "billing_issue",
+    "incoming_subject": "Downgraded but still charged full price",
+    "incoming_body": "I downgraded from the Pro plan ($49/mo) to the Basic plan ($15/mo) on the 12th, but my invoice this month still shows the full $49 charge. Can you fix this and refund the difference?",
+    "customer_context": {
+      "order_id": null,
+      "product": "Pro -> Basic plan downgrade",
+      "prior_thread": null
+    },
+    "reply_body": "Thanks for catching this. I checked your account and confirmed the downgrade to Basic went through on the 12th, but it looks like the plan change didn't sync correctly with this month's invoice, which is why you were billed the full Pro rate.\n\nI've corrected the invoice and refunded the $34 difference ($49 - $15) back to your original payment method; it should post within 5-7 business days. Going forward, your account is confirmed on the $15/mo Basic plan and future invoices will reflect that.\n\nSorry for the confusion, and let me know if the refund doesn't show up.",
+    "agent_persona": "formal",
+    "tags": ["plan_downgrade", "billing_sync_error", "partial_refund"]
+  },
+  {
+    "id": "seed_012",
+    "category": "technical_support",
+    "incoming_subject": "Can't connect my bank account for the third day",
+    "incoming_body": "I've tried linking my Chase account for 3 days now, it keeps failing with 'connection error' at the last step. I've tried on both the app and website, restarted, cleared cache. Nothing works.",
+    "customer_context": {
+      "order_id": null,
+      "product": "bank account linking",
+      "prior_thread": null
+    },
+    "reply_body": "Sorry for the run-around over the last three days - that's a lot of troubleshooting on your side for something that should just work.\n\nWe're aware of an intermittent issue with our banking partner's connection to Chase specifically, which matches what you're describing, and it's not something clearing cache or restarting can fix since the failure is on the connection handshake itself.\n\nOur integrations team is actively working with the banking partner on a fix; I don't have an exact ETA yet, but I'll personally follow up on this thread the moment it's resolved so you don't have to keep checking back. In the meantime, if you need to add transactions manually to avoid falling behind, I'm happy to walk you through the manual-entry option - just let me know.",
+    "agent_persona": "empathetic",
+    "tags": ["known_outage", "third_party_dependency", "manual_workaround_offered"]
+  }
+]
